@@ -1,1 +1,1 @@
-https://stable.konik.a
+https://stable.konik.ai
