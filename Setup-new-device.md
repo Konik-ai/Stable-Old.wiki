@@ -1,8 +1,11 @@
-## Method 1 - pairing any device (clean slate):
+### Method 1 - pairing any device (clean slate):
 Just flash your device using: https://flash.konik.ai/ in order to use our server.
+![image](https://github.com/user-attachments/assets/76073a36-496b-4d7f-a908-91e6e0e828b7)
+Scan QR code
 
+### Method 2 - pairing any device and re-uploading existing logs the stable.konik.ai:
+[SSH](https://github.com/commaai/openpilot/wiki/SSH) to the device. 
 
-## Method 2 - pairing any device and re-uploading existing logs the stable.konik.ai:
 Paste this into `launch_openpilot.sh`:
 ```
 export API_HOST=https://api.konik.ai/
@@ -21,3 +24,5 @@ If files were already uploaded to connect.comma.ai, you can still reupload them 
 ```
 find /data/media/0/realdata -type f -mtime +30 -exec sh -c 'setfattr -x user.upload "$1" && echo "Removed user.upload from $1"' sh {} \;
 ```
+
+Go to https://stable.konik.ai/ (not connect.comma.ai) and pair using QR code from the device.
