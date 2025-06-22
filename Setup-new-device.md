@@ -1,10 +1,12 @@
-### Method 1 - pairing any device (clean slate):
+### Method 1 - flash.konik.ai
+Pairing any device (clean slate):
 1. Flash your device using: https://flash.konik.ai/ in order to use our server.
 ![image](https://github.com/user-attachments/assets/76073a36-496b-4d7f-a908-91e6e0e828b7)
 
 2. Scan QR code on the device
 
-### Method 2 - pairing any device and re-uploading existing logs the stable.konik.ai:
+### Method 2 - SSH:
+Pairing any device and re-uploading existing logs the stable.konik.ai
 1. [SSH](https://github.com/commaai/openpilot/wiki/SSH) to the device. 
 
 2. Paste this into `launch_openpilot.sh`:
