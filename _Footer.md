@@ -1,0 +1,1 @@
+https://stable.konik.a
