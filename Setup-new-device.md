@@ -5,7 +5,7 @@ Pairing any device (clean slate):
 
 2. Scan QR code on the device
 
-### Method 2 - SSH:
+### Method 2 - SSH
 Pairing any device and re-uploading existing logs the stable.konik.ai
 1. [SSH](https://github.com/commaai/openpilot/wiki/SSH) to the device. 
 
