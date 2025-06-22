@@ -27,7 +27,7 @@ sudo reboot
 
 4. Go to https://stable.konik.ai/ (not connect.comma.ai) and pair using QR code from the device.
 
-If files were already uploaded to connect.comma.ai, you can still reupload them to stable.konik.ai, by clearing the `user.upload` attribute, e.g. for last 30 days:
+If files were already uploaded to connect.comma.ai, you can still reupload them to stable.konik.ai, by clearing the `user.upload` attribute:
 ```
-find /data/media/0/realdata -type f -mtime +30 -exec sh -c 'setfattr -x user.upload "$1" && echo "Removed user.upload from $1"' sh {} \;
+find /data/media/0/realdata -type f -exec sh -c 'setfattr -x user.upload "$1" && echo "Removed user.upload from $1"'
 ```
