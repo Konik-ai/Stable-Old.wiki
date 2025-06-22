@@ -4,6 +4,9 @@ Pairing any device (clean slate):
 ![image](https://github.com/user-attachments/assets/76073a36-496b-4d7f-a908-91e6e0e828b7)
 
 2. Scan QR code on the device
+<img width="333" alt="image" src="https://github.com/user-attachments/assets/e444c506-6735-4cab-ba68-0a3f5fee7ba6"/>
+
+
 
 ### Method 2 - SSH
 Pairing any device and re-uploading existing logs the stable.konik.ai
