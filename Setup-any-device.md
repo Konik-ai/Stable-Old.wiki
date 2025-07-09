@@ -5,8 +5,8 @@ Pairing any device (clean slate):
 
 2. You can scan QR code with your phone
 
-<img height="222" alt="pair button" src="https://github.com/user-attachments/assets/bb6b8161-7559-42a6-896c-0ec471133428"/> - 
-<img height="222" alt="QR photo" src="https://github.com/user-attachments/assets/e444c506-6735-4cab-ba68-0a3f5fee7ba6"/> 📲
+   <img height="222" alt="pair button" src="https://github.com/user-attachments/assets/bb6b8161-7559-42a6-896c-0ec471133428"/> - 
+   <img height="222" alt="QR photo" src="https://github.com/user-attachments/assets/e444c506-6735-4cab-ba68-0a3f5fee7ba6"/> 📲
 
 
 
